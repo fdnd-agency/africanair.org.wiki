@@ -18,19 +18,7 @@ Er is een werkende basis voor africanair.org. In de repository is een bestaande 
 
 ## Feature wishlist
 
-| Functionaliteit | Gebruikerswaarde | Passend bij Workflow, Tooling & Frameworks |
-| --- | --- | --- |
-| Stadsoverzicht en stadselectie | Bezoekers kunnen een stad kiezen en direct zien welke data beschikbaar is. | Dynamische routes, data fetching, loading/error/empty states, responsive navigatie. |
-| Dashboard per stad | Een bezoeker ziet de recente luchtkwaliteit, meetlocaties en een korte duiding in één overzicht. | Frameworkcomponenten, server/client rendering-keuze, toegankelijke datavisualisatie. |
-| Tijdreeks en periodefilter | Bezoekers vergelijken metingen over een zelfgekozen periode en herkennen ontwikkeling of datagaten. | Queryparameters, API-filters, URL-state, forms, progressive enhancement. |
-| Kaart met meetlocaties | Bezoekers begrijpen waar meetpunten staan en kunnen vanuit kaart én lijst een meetpunt kiezen. | Leaflet of alternatief, toegankelijke kaartalternatieven, lazy loading, performance. |
-| Meetpuntdetail | Per meetpunt: locatie, status, startdatum, recente metingen, datadekking en context. | Dynamische detailpagina’s, datacontract, semantische contentstructuur en SEO. |
-| Uitleg bij waarden en meetmethode | Niet-experts begrijpen welke stof of waarde wordt getoond, welke eenheid geldt en wat de beperkingen zijn. | Contentmodellering in een headless CMS, herbruikbare uitlegcomponenten, content design. |
-| Vergelijken van steden of meetpunten | Bezoekers kunnen een afgebakende vergelijking maken zonder verschillen te oversimplificeren. | Gedeelde state, vergelijkingstabellen/-grafieken, toegankelijke interactie en performancebudget. |
-| Download en deelbare weergave | Onderzoekers en partners kunnen een afgebakende dataset of een link naar een gefilterde weergave gebruiken. | API-ontwerp, exportformaten, validatie, URL-state, rate limiting en foutafhandeling. |
-| Datakwaliteit en actualiteit | Bezoekers kunnen zien wanneer data voor het laatst is bijgewerkt, hoeveel metingen ontbreken en wat de dekking is. | Datatransformaties, metadata, scheduled jobs of build hooks, transparante states. |
-| Beheeromgeving met steden als scope | Beheerders beheren alleen data binnen hun eigen stad of rol. | Authenticatie en autorisatie, city-scoped users, beveiliging, auditbare workflow. |
-| Componentbibliotheek en documentatie | Volgende teams gebruiken consistente, geteste UI-componenten en datapatronen. | Design tokens, atomic/component architecture, Storybook of alternatief, documentatie en tests. |
+
 
 ## Resources
 
@@ -42,3 +30,8 @@ Er is een werkende basis voor africanair.org. In de repository is een bestaande 
 
 ### Directus API endpoints
 
+[](https://fdnd-agency.directus.app/admin/content/apa_sampling_points)
+[](https://fdnd-agency.directus.app/admin/content/apa_measurements)
+[](https://fdnd-agency.directus.app/admin/content/apa_tubes)
+[](https://fdnd-agency.directus.app/admin/content/apa_cities)
+[](https://fdnd-agency.directus.app/admin/content/apa_users)

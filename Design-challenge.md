@@ -8,7 +8,7 @@ Opdrachtgever: KNMI
 Luchtkwaliteit is een onderwerp met directe maatschappelijke betekenis. Bezoekers moeten daarom niet alleen data kunnen bekijken, maar ook kunnen begrijpen wat die data betekent, hoe actueel deze is en welke onzekerheden of beperkingen eraan verbonden zijn.
 
 ## Achtergrond en aanleiding
-Er is een werkende basis voor africanair.org. Een eerst prototype is ontwikkeld bij CMD wat vervolgens doorontwikkeld is bij FDND naar een eerste release candidate. het KNMI en de FDND willen de samenwerking verder uitbouwen en de website doorontwikkelen naar ene tweede release candidate.
+Er is een werkende basis voor africanair.org. Een eerst prototype is ontwikkeld bij CMD wat vervolgens doorontwikkeld is bij FDND naar een eerste release candidate. het KNMI en de FDND willen de samenwerking verder uitbouwen en de website doorontwikkelen naar een tweede release candidate.
 
 
 ## Design challenge

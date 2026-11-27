@@ -17,6 +17,9 @@ Er is een werkende basis voor africanair.org. Een eerst prototype is ontwikkeld 
 
 ## Resources
 
+### Design
+[Figma Design](https://www.figma.com/design/KZflsIPfoDQIXCI3dIq0Fe/KNMI-Air-Pollution-Africa?node-id=0-1&p=f&t=EEZhUlntLBSYfUfH-0)
+
 ### Project
 
 - [Live website — africanair.org](https://africanair.org/)
